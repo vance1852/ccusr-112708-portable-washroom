@@ -1,0 +1,55 @@
+{
+  "cabins": {
+    "A": {
+      "clean": "N1",
+      "waste": "W1",
+      "accessible": true
+    },
+    "B": {
+      "clean": "N1",
+      "waste": "W1",
+      "accessible": false
+    },
+    "C": {
+      "clean": "N2",
+      "waste": "W3",
+      "accessible": true
+    }
+  },
+  "tanks": {
+    "W1": {
+      "capacity_l": 110
+    },
+    "W2": {
+      "capacity_l": 105
+    },
+    "W3": {
+      "capacity_l": 90
+    },
+    "N1": {
+      "capacity_l": 120
+    },
+    "N2": {
+      "capacity_l": 80
+    }
+  },
+  "nominal_use": {
+    "clean_l": 7,
+    "waste_l": 12
+  },
+  "shared": [
+    "A",
+    "B"
+  ],
+  "wire_fields": {
+    "level": "箱号 体积",
+    "use": "舱号 使用号 阶段",
+    "hold": "顾客号 需求",
+    "truck": "车辆 箱号 阶段",
+    "couple": "舱 箱号 状态",
+    "lock": "舱 状态",
+    "link": "连接态",
+    "ask": "舱",
+    "start_shift": "班次 开始秒"
+  }
+}
